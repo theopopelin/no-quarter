@@ -1,6 +1,6 @@
 services:
   node:
-    image: node:24
+    image: node:24-alpine3.24
     working_dir: /app
     volumes:
       - .:/app
