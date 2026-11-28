@@ -58,7 +58,7 @@ function toggleExpanded(clipId) {
       </p>
 
       <h1 class="clips-title">
-        RECENT <span>CLIPS.</span>
+        RECENT <span>CLIPS</span>
       </h1>
 
       <p class="clips-description">

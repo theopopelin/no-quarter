@@ -75,7 +75,7 @@ const filteredPlayers = computed(() => {
       </p>
 
       <h1 class="ranking-title">
-        GLOBAL <span>RANKING.</span>
+        GLOBAL <span>RANKING</span>
       </h1>
 
       <p class="ranking-description">

@@ -50,7 +50,7 @@ onMounted(() => {
   <section class="violentometer" aria-labelledby="violentometer-title">
     <div class="violentometer-heading">
       <h2 id="violentometer-title" class="violentometer-title">
-        THE <span>VIOLENTOMETER.</span>
+        THE <span>VIOLENTOMETER</span>
       </h2>
 
       <p class="violentometer-eyebrow">

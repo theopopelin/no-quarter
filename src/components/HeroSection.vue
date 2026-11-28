@@ -7,10 +7,10 @@ import '../assets/css/HeroSection.css'
 
 
     <h1 class="hero-title">
-      DEATHWISH<span>.</span>
+      DEATHWISH<span><</span>
     </h1>
         <p class="hero-eyebrow">
-      <span>//</span>DARK HARVEST TRACKER
+      <span>//</span>JOIN THE HARVEST
     </p>
   </section>
 </template>

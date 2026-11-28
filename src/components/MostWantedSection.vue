@@ -86,7 +86,7 @@ onMounted(loadPlayers)
       </p>
 
       <h2 class="most-wanted-title">
-        THE MOST <span>WANTED.</span>
+        THE MOST <span>WANTED</span>
       </h2>
     </div>
 
